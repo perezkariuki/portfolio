@@ -62,7 +62,7 @@
         }, observerOptions);
 
         // Observe elements
-        document.querySelectorAll('.project-card, .about-container, .contact-container').forEach(el => {
+        document.querySelectorAll('.project-card, .timeline-item, .certifications, .about-container, .contact-container').forEach(el => {
             el.style.opacity = '0';
             el.style.transform = 'translateY(30px)';
             el.style.transition = 'all 0.6s ease';

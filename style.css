@@ -649,3 +649,104 @@
                 grid-template-columns: 1fr;
             }
         }
+        /* Private / client-work label on project cards */
+        .project-private {
+            font-size: 0.75rem;
+            color: var(--text);
+            border: 1px solid rgba(136, 146, 176, 0.4);
+            border-radius: 20px;
+            padding: 0.15rem 0.7rem;
+        }
+
+        /* Experience Section */
+        .experience {
+            padding: 6rem 5%;
+            background: var(--primary);
+        }
+
+        .timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            border-left: 2px solid rgba(100, 255, 218, 0.3);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 0 0 3rem 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 0.35rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 10px var(--accent);
+        }
+
+        .timeline-date {
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .timeline-item h3 {
+            color: var(--highlight);
+            font-size: 1.35rem;
+            margin: 0.3rem 0 1rem;
+        }
+
+        .timeline-company {
+            color: var(--accent);
+            font-weight: 400;
+        }
+
+        .timeline-item ul,
+        .cert-list {
+            list-style: none;
+        }
+
+        .timeline-item li,
+        .cert-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .timeline-item li::before,
+        .cert-list li::before {
+            content: '▹';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .certifications {
+            max-width: 800px;
+            margin: 1rem auto 0;
+        }
+
+        .certifications h3 {
+            color: var(--highlight);
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
+        }
+
+        .cert-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 0 2rem;
+        }
+
+        @media (max-width: 600px) {
+            .timeline-item {
+                padding-left: 1.25rem;
+            }
+
+            .cert-list {
+                grid-template-columns: 1fr;
+            }
+        }
